@@ -9,11 +9,6 @@ public class ValidadorLote {
 
     public static void reverFornecedor() {
         System.out.println("A rever fornecedor");
-        // Pausa curtíssima, não é problema.
-        long fim = System.nanoTime() + 1 * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 
     public static void comporFicheiro() {

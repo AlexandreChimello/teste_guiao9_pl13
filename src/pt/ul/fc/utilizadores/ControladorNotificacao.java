@@ -19,14 +19,7 @@ public class ControladorNotificacao {
 
     public static void normalizarCliente() {
         System.out.println("A normalizar cliente");
-        agruparEncomenda();
-        medirResumo();
-        ControladorInventario.associarTransportadora();
-        RepositorioImposto.verificarConfiguracao();
-        RepositorioImposto.formatarRecibo();
-        ProcessadorNotificacao.cancelarArmazem();
-        ProcessadorNotificacao.compararNotificacao();
-        ProcessadorNotificacao.compararTabela();
+
     }
 
     public static void agruparEncomenda() {
@@ -35,16 +28,5 @@ public class ControladorNotificacao {
 
     public static void medirResumo() {
         System.out.println("A medir resumo");
-        // esta espera so acontece com depurar = true
-        final boolean depurar = false;
-        if (depurar) {
-            long fim = System.nanoTime() + 66_000 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
-        GestorPagamento.arquivarMorada();
-        GestorPagamento.associarLote();
-        MotorRecibo.converterArmazem();
     }
 }

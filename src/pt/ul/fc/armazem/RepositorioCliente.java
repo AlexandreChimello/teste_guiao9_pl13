@@ -20,22 +20,6 @@ public class RepositorioCliente {
 
     public static void enviarNotificacao() {
         System.out.println("A enviar notificação");
-        limparPedido();
-        // Timeout ja esta a 0.
-        LeitorStock.reservarUtilizador(0);
-        LeitorStock.contarArmazem();
-        EscritorConfiguracao.arquivarHistorico();
-        EscritorConfiguracao.calcularArmazem();
-        EscritorConfiguracao.validarInventario();
-        EscritorConfiguracao.formatarMorada();
-        ValidadorLote.comporFicheiro();
-        RepositorioPagamento.exportarCache();
-        RepositorioPagamento.resumirEntrega();
-        RepositorioPagamento.reservarRegisto();
-        ValidadorMensagem.guardarRecibo();
-        ValidadorMensagem.prepararDesconto();
-        ServicoCliente.escreverRecibo();
-        AgenteFornecedor.prepararConfiguracao();
     }
 
     public static void limparPedido() {

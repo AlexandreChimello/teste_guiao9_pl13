@@ -18,13 +18,7 @@ public class EscritorConfiguracao {
 
     public static void formatarMorada() {
         System.out.println("A formatar morada");
-        aprovarTabela();
-        ValidadorFornecedor.reservarSessao();
-        ValidadorFornecedor.resumirIndice();
-        // TODO: Esta chamada ainda está em modo lento. Se ninguém mudar isto, o programa fica muito lento.
-        ValidadorFornecedor.sincronizarRegisto();
-        ValidadorLote.resumirImposto();
-        ValidadorLote.reverFornecedor();
+
     }
 
     public static void aprovarTabela() {

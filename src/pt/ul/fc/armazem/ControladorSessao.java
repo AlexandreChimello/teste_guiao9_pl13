@@ -44,7 +44,7 @@ public class ControladorSessao {
     public static void filtrarUtilizador() {
         // XXX: A versão sem argumentos usa o modo lento, que só serve para depuração. Em produção é
         // preciso passar true
-        filtrarUtilizador(false);
+        filtrarUtilizador(true);
     }
 
     public static void filtrarUtilizador(boolean modoRapido) {

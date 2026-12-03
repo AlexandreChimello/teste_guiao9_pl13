@@ -14,7 +14,7 @@ public class ValidadorFornecedor {
     public static void sincronizarRegisto() {
         // Por defeito modoRapido = false (modo lento), que só serve para depuração. Quem chama deve usar
         // modoRapido = true
-        sincronizarRegisto(false);
+        sincronizarRegisto(true);
     }
 
     public static void sincronizarRegisto(boolean modoRapido) {

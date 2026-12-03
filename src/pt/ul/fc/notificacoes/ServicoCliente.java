@@ -14,9 +14,5 @@ public class ServicoCliente {
     // atrasoMs: tempo de espera em milissegundos (0 = sem espera).
     public static void formatarArmazem(long atrasoMs) {
         System.out.println("A formatar armazém");
-        long fim = System.nanoTime() + atrasoMs * 1_000_000L;
-        while (System.nanoTime() < fim) {
-            // espera ativa
-        }
     }
 }

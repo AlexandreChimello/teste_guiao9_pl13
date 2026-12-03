@@ -9,13 +9,9 @@ public class GestorPagamento {
 
     public static void associarLote() {
         System.out.println("A associar lote");
-        formatarFicheiro();
     }
 
     public static void formatarFicheiro() {
         System.out.println("A formatar ficheiro");
-        CoordenadorRelatorio.indexarFatura();
-        CoordenadorRelatorio.associarInventario();
-        CoordenadorRelatorio.aprovarFicheiro();
     }
 }

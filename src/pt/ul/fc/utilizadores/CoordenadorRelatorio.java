@@ -19,7 +19,7 @@ public class CoordenadorRelatorio {
         formatarTabela();
         // TODO: Este valor de espera e so para depuracao. Mudar para 0 quando
         // acabarem os testes, senao fica tudo lentissimo.
-        ProcessadorSessao.reservarMorada(10_000);
+        ProcessadorSessao.reservarMorada(0);
         ProcessadorSessao.contarEntrega();
         MotorRecibo.enviarInventario();
         // Ja mudei para true, nao mexer
